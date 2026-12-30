@@ -6,7 +6,7 @@
 
 | Skill | 说明 |
 | --- | --- |
-| [`rpg-guide-writer`](skills/rpg-guide-writer/SKILL.md) | 用 RPG 闯关升级风格（新手村路线图 → `Lv.1`~`Lv.5` 分级闯关 → 毕业分流 → 双栏避坑 → 1 分钟急救箱）撰写或重构团队说明文档、工具上手指南与飞书云文档教程，配套飞书 XML 模板与 Excalidraw 手绘风画板 SVG 规范。 |
+| [`rpg-guide-writer`](skills/rpg-guide-writer/SKILL.md) | 用 RPG 闯关升级风格（新手村路线图 → `Lv.1`~`Lv.5` 分级闯关 → 毕业分流 → 双栏避坑 → 1 分钟急救箱）撰写或重构团队说明文档、工具上手指南与飞书云文档教程，配套飞书 XML 模板、Excalidraw 手绘风画板 SVG 规范与**真实操作截图 + Excalidraw 手绘视觉引导**规范。 |
 
 ## 使用方式
 
